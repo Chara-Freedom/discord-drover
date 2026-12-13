@@ -8,7 +8,7 @@ The program works locally at the specific process level (without drivers) and do
 
 ## Installation
 
-The latest version of the program can be downloaded from the [latest release page](https://github.com/hdrover/discord-drover/releases/latest).
+The latest version of the program can be downloaded from the [latest release page](https://github.com/Chara-Freedom/discord-drover/releases/latest).
 
 ### Automatic Installation
 
